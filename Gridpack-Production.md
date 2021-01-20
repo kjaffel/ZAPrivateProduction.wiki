@@ -6,7 +6,6 @@
    3.  Script for launching the production. 
 
 If one of these fails, everything fails. 
-##  * Cards
  The set of cards are composed of:
 
    1.  XXX_proc_card_mg5.dat: Is where you declare the process that ou are interested in generate.
