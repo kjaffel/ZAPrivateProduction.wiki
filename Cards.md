@@ -1,5 +1,6 @@
 
-#proc_card.dat
+# proc_card.dat
+ In this card you can define multiparticles labels, you should import a model and finally you define the process or processes that you are interested in generate with MG.  
 ```
 set group_subprocesses Auto
 set ignore_six_quark_processes False
@@ -46,6 +47,12 @@ import model 2HDMtII_NLO
 generate p p > h2 > h3 Z [QCD] @0
 
 ```
+- Check the [Link to OLD 2HDM cards](https://github.com/cms-sw/genproductions/tree/60013422c59c7c56c39441896f296cb371094777/bin/MadGraph5_aMCatNLO/cards/production/13TeV/higgs/HToZATo2L2B)
+- Check the [Link to my 2HDM cards for full run 2 ]( https://github.com/kjaffel/ZAPrivateProduction/tree/master/PrivateProd_run2 )
+
+- Be careful you need to keep an eye of discussion and report of known issues in centrally produced MC [here](https://twiki.cern.ch/twiki/bin/view/CMS/MCKnownIssues) !!
+
+
 
 - The default number of unweighted events requested in aMC@NLO is nevents = 1E4.
 - Normally for the event generation the number of requested unweighted events was increased to nevents = 1E5.
