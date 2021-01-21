@@ -40,7 +40,7 @@ generate p p > h2 > h3 Z b b~ [QCD] @0 # bb associated production @ NLO 4F-schem
   ## NLO_5F-scheme
 define p = p b b~  # include bb in the proton defintion
 import model 2HDMtII_NLO-masslesbQuarks
-generate process p p > h2 > h3 Z [QCD] @0 # bb associated production @NLO 5F-scheme
+generate p p > h2 > h3 Z [QCD] @0 # bb associated production @NLO 5F-scheme
 
   ## gg fusion Loopinduced == LO == [noborn=QCD]
 import model 2HDMtII_NLO
