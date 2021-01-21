@@ -25,6 +25,7 @@ define j = g u c d s u~ c~ d~ s~
 define vl = ve vm vt
 define vl~ = ve~ vm~ vt~
 
+import 2HDM_NLO
   ## gg fusion and qq annhilation aT Tree-level , HEFT
 generate p p > h2 > h3 Z HG=1, h3 > b b~, z > l+ l- @0
   ## bb associated production @LO 4F-scheme
@@ -37,13 +38,13 @@ import model 2HDMtII_NLO
 generate p p > h2 > h3 Z b b~ [QCD] @0 # bb associated production @ NLO 4F-scheme
 
 
-  ## NLO_5F-scheme
+  ## NLO_5F-scheme 
 define p = p b b~  # include bb in the proton defintion
-import model 2HDMtII_NLO-masslesbQuarks
+import model 2HDMtII_NLO-masslesbQuarks **or** simply import 2HDM5F_NLO
 generate p p > h2 > h3 Z [QCD] @0 # bb associated production @NLO 5F-scheme
 
   ## gg fusion Loopinduced == LO == [noborn=QCD]
-import model 2HDMtII_NLO
+import model 2HDMtII_NLO   "no q q~ contribution , it's pure loop"
 generate p p > h2 > h3 Z [QCD] @0
 
 ```
