@@ -58,3 +58,8 @@ generate p p > h2 > h3 Z [QCD] @0
 - The default number of unweighted events requested in aMC@NLO is nevents = 1E4.
 - Normally for the event generation the number of requested unweighted events was increased to nevents = 1E5.
 - When a fixed renormalization and factorisation scale was used, normally the renormalization and factorisation scale factor was set to muR_ref_fixed = muF1_ref_fixed = muF2_ref_fixed = 235 GeV.
+
+
+
+Ref: 
+- [1][Matching, A.George(UCSB)](http://hep.ucsb.edu/people/cag/Matching.pdf)
