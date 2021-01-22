@@ -62,4 +62,4 @@ generate p p > h2 > h3 Z [QCD] @0
 
 
 Ref: 
-- 1. [Matching, A.George(UCSB)](http://hep.ucsb.edu/people/cag/Matching.pdf)
+- [1] [Matching, A.George(UCSB)](http://hep.ucsb.edu/people/cag/Matching.pdf)
