@@ -44,7 +44,7 @@ import model 2HDMtII_NLO-masslesbQuarks **or** simply import 2HDM5F_NLO
 generate p p > h2 > h3 Z [QCD] @0 # bb associated production @NLO 5F-scheme
 
   ## gg fusion Loopinduced == LO == [noborn=QCD]
-import model 2HDMtII_NLO   "no q q~ contribution , it's pure loop"
+import model 2HDMtII_NLO   "no q q~ > h2 contribution , it's pure top and bottom loop"
 generate p p > h2 > h3 Z [QCD] @0
 
 ```
