@@ -13,3 +13,16 @@ If one of these fails, everything fails.
    3.  XXX_param_card.dat: Is where you set the different values of the parameters of the model as masses. 
    4.  XXX_madspin_card.dat:
 XXX stands for the name of the production you are interested to give, that can be whatever string but should be the same in all the cards.
+
+
+# Troubles Shooting:
+## If you try to genrate your gridpack and you get such an error : try `condor_spool` or `condor` instead of `1nh`
+```
+Command "launch -n pilotrun" interrupted with error:
+ClusterManagmentError : fail to submit to the cluster: 
+	bsub error, returned signal No such file or directory
+	
+Please report this bug on https://bugs.launchpad.net/mg5amcnlo
+More information is found in '/eos/home-k/kjaffel/ZAAnalysis_run2/ZAPrivateProduction/genproductions/bin/MadGraph5_aMCatNLO/HToZATo2L2B_500p00_300p00_40p00_bbH4F_TuneCP5_13TeV-amcatnloFXFX-pythia8/HToZATo2L2B_500p00_300p00_40p00_bbH4F_TuneCP5_13TeV-amcatnloFXFX-pythia8_gridpack/work/processtmp/pilotrun_tag_1_debug.log'.
+Please attach this file to your report.
+```
