@@ -16,9 +16,8 @@ XXX stands for the name of the production you are interested to give, that can b
 
 
 # Troubles Shooting:
-##ClusterManagmentError:
->  If you tried to generate your gridpacks and you face such an error : 
-> > try `condor_spool` or `condor` instead of `1nh`
+## ClusterManagmentError:
+1. If you tried to generate your gridpacks and you face such an error, try `condor_spool` or `condor` instead of `1nh`
 ```
 Command "launch -n pilotrun" interrupted with error:
 ClusterManagmentError : fail to submit to the cluster: 
