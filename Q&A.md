@@ -12,12 +12,12 @@ process. Please refer to the README file one directory above this
 
 This README includes information on how 
 
-A)-  generate events.
-B)- how to run in cluster/multi-core mode
-C)- how to launch sequential run (called multi-run)
-D)- How to launch Pythia/PGS/Delphes
-E)- How to prevent automatic opening of html pages
-F)- How to link to lhapdf 
+* A)- generate events.
+* B)- how to run in cluster/multi-core mode
+* C)- how to launch sequential run (called multi-run)
+* D)- How to launch Pythia/PGS/Delphes
+* E)- How to prevent automatic opening of html pages
+* F)- How to link to lhapdf 
 G)- How to run in gridpack mode
 
 A) To generate events:
@@ -38,11 +38,12 @@ type and energy, choice of parton distribution functions and scales.
 They are given by the file run_card.dat in the Cards directory. This
 file should be edited manually, following the syntax given in the
 example file.
-**Warning!** For several reasons, avoid running more than 100,000
+
+> **Warning!: For several reasons, avoid running more than 100,000
 events per run. Instead perform several runs to reach the luminosity
 you need, e.g. using the multi_run describe below. Subsequent runs
 automatically update the random seed, so the results from different
-runs are statistically independent.
+runs are statistically independent.**
 3) Run bin/generate_events to generate the events and calculate the
 cross-section.
 
@@ -54,12 +55,14 @@ You first need to install it. For this launch MG5 ($MG5PATH/bin/mg5)
 and type `install pythia-pgs`/ `install Delphes`.
 If they are detected, the first question asked when launching ./bin/generate_events
 should be something like:
+```
 Which programs do you want to run?
   0 / auto    : running existing card
   1 / parton  :  Madevent
   2 / pythia  : MadEvent + Pythia.
   3 / pgs     : MadEvent + Pythia + PGS.
  [0, 1, 2, 3, auto, parton, pythia, pgs][20s to answer] 
+```
 if this is not that means that you need to specify the path of the new program
 in the file Cards/me5_configuration.txt . By default they are 
 installed in the MG5 directory.
@@ -111,14 +114,16 @@ In this section, I will presupose that the corresponding package is
 already installed and configured properly. (See section how to generate 
 events if this is not the case)
 
-In order to launch pythia/pgs/delphes on a sample, you need first to
+In order to launch `pythia/pgs/delphes` on a sample, you need first to
 launch the interactive session of madevent `./bin/madevent`
 and then you can enter of the following command
+```
 pythia RUN [--run_options]
 pgs RUN [--run_options]
 delphes RUN [--run_options]
 where RUN is the run_name of the run. One of the convenient options is
 --tag=XXXX
+```
 which allow to specify the tag name in case of multiple runs with
 the same program. Note that by default, a unique run tag is generated 
 for each time you run.
@@ -126,10 +131,10 @@ for each time you run.
 E) How to prevent automatic opening of the crossx.html page:
 ------------------------------------------------------------
 
-Edit the file ./Cards/me5_configuration.txt and set
-the option automatic_html_opening to `False`.
+Edit the file `./Cards/me5_configuration.txt` and set
+the option `automatic_html_opening` to `False`.
 You can also edit the MG5 configuration card
-input/mg5_configuration.txt
+`input/mg5_configuration.txt`
 in order to have this value on False by default for all subsequently 
 generated processes.
 
@@ -138,11 +143,13 @@ F) How to run with a LHAPDF set
 -------------------------------
 
 1) Install lhapdf on your computer
-2) If not install globally, modify the file input/mg5_configuration.txt
-and specify the path to the script lhpadfconfig.
+2) If not install globally, modify the file `input/mg5_configuration.txt`
+and specify the path to the script `lhpadfconfig`.
 3) in the run_card use the following parameter
+```
  'lhapdf'    = pdlabel     ! PDF set
  10042       = lhaid       ! PDF number used ONLY for LHAPDF
+```
 4) RUN as usual
 
 
