@@ -30,5 +30,6 @@ Please attach this file to your report.
 ## req_acc and events generation
 1. When you do the launch of the NLO event generation, set the parameter in 'nevents' to zero (in the run_card) and the parameter req_acc to 0.001 (also in the run_card). This will skip the event generation step, but does create the grids with a 0.001 relative precision (basically enough for infinite number of events) that can be used to generate events later on. 
 2. If you want to generate less than a total of 1M events, you can increase the req_acc to 1/sqrt(number of events) so that the grid setup step is slightly faster. 
-ref: https://answers.launchpad.net/mg5amcnlo/+question/243268
+### ref:
+- [1]: https://answers.launchpad.net/mg5amcnlo/+question/243268
 
