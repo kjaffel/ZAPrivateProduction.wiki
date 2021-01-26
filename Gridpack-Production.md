@@ -12,6 +12,7 @@ If one of these fails, everything fails.
    2.  XXX_run_card.dat: Is where you define different variables that sets particular options on how MG runs and generate the process.
    3.  XXX_param_card.dat: Is where you set the different values of the parameters of the model as masses. 
    4.  XXX_madspin_card.dat:
+
 XXX stands for the name of the production you are interested to give, that can be whatever string but should be the same in all the cards.
 
 
