@@ -176,4 +176,5 @@ to know the technical details please read:
 https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/IntroGrid
 
 H) Reading and setting decay width values
+----------------------------------------------------
 https://answers.launchpad.net/mg5amcnlo/+question/233563
