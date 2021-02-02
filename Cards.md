@@ -60,6 +60,14 @@ generate p p > h2 > h3 Z [QCD] @0
 - When a fixed renormalization and factorisation scale was used, normally the renormalization and factorisation scale factor was set to muR_ref_fixed = muF1_ref_fixed = muF2_ref_fixed = 235 GeV.
 
 
+# param_card.dat 
+```
+Please note that the automatic computation of the width is only valid in narrow-width approximation and at tree-level.
+set param_card 25 width Auto
+set param_card 35 width Auto
+set param_card 36 width Auto
+set param_card 37 width Auto
 
+```
 Ref: 
 - [1] [Matching, A.George(UCSB)](http://hep.ucsb.edu/people/cag/Matching.pdf)
