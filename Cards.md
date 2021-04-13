@@ -1,30 +1,21 @@
 
 # proc_card.dat
- In this card you can define multiparticles labels, you should import a model and finally you define the process or processes that you are interested in generate with MG.  
+ In this card you can define multi-particles labels, you should import a model and finally you define the process or processes that you are interested in generate with MG.  
+## 2HDMt_II @ NLO 
 ```
-set group_subprocesses Auto
-set ignore_six_quark_processes False
-set loop_optimized_output True
-set complex_mass_scheme False
-import model sm
-define p = g u c d s u~ c~ d~ s~
-define j = g u c d s u~ c~ d~ s~
-define l+ = e+ mu+
-define l- = e- mu-
-define vl = ve vm vt
-define vl~ = ve~ vm~ vt~
+  ## bbH : bb-associated production
 import model 2HDMtII_NLO
-set group_subprocesses Auto
-set ignore_six_quark_processes False
-set gauge unitary
-set complex_mass_scheme False
-define l+ = e+ mu+
-define l- = e- mu-
-define p = g u c d s u~ c~ d~ s~
-define j = g u c d s u~ c~ d~ s~
-define vl = ve vm vt
-define vl~ = ve~ vm~ vt~
+#4F-scheme is the default
+#to turn ti 5F-scheme add
+#define p = p b b~  # include bb in the proton defintion 
+generate p p > h2 > h3 Z b b~ [QCD]
 
+  ## gg fusion Loopinduced == LO == [noborn=QCD]
+import model 2HDMtII_NLO   "no q q~ > h2 contribution , it's pure top and bottom loop"
+generate p p > h2 > h3 Z [QCD] @0
+```
+## 2HDM @ LO
+```
 import 2HDM_NLO
   ## gg fusion and qq annhilation aT Tree-level , HEFT
 generate p p > h2 > h3 Z HG=1, h3 > b b~, z > l+ l- @0
@@ -42,11 +33,6 @@ generate p p > h2 > h3 Z b b~ [QCD] @0 # bb associated production @ NLO 4F-schem
 define p = p b b~  # include bb in the proton defintion
 import model 2HDMtII_NLO-masslesbQuarks **or** simply import 2HDM5F_NLO
 generate p p > h2 > h3 Z [QCD] @0 # bb associated production @NLO 5F-scheme
-
-  ## gg fusion Loopinduced == LO == [noborn=QCD]
-import model 2HDMtII_NLO   "no q q~ > h2 contribution , it's pure top and bottom loop"
-generate p p > h2 > h3 Z [QCD] @0
-
 ```
 - Check the [Link to OLD 2HDM cards](https://github.com/cms-sw/genproductions/tree/60013422c59c7c56c39441896f296cb371094777/bin/MadGraph5_aMCatNLO/cards/production/13TeV/higgs/HToZATo2L2B)
 - Check the [Link to my 2HDM cards for full run 2 ]( https://github.com/kjaffel/ZAPrivateProduction/tree/master/PrivateProd_run2 )
@@ -70,5 +56,5 @@ set param_card 37 width Auto
 
 ```
 # run_card.dat: 
-- [Matching and merging ] [Matching, A.George(UCSB)](http://hep.ucsb.edu/people/cag/Matching.pdf)
+- [Matching and merging ](http://hep.ucsb.edu/people/cag/Matching.pdf)
 - [choice of asrwgtflavor](https://answers.launchpad.net/mg5amcnlo/+question/269595)
