@@ -71,3 +71,4 @@ set param_card 37 width Auto
 ```
 Ref: 
 - [1] [Matching, A.George(UCSB)](http://hep.ucsb.edu/people/cag/Matching.pdf)
+- [choice of asrwgtflavor](https://answers.launchpad.net/mg5amcnlo/+question/269595)
