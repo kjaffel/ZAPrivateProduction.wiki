@@ -1,4 +1,3 @@
-# Troubles Shooting:
 ## ClusterManagmentError:
 1. If you tried to generate your gridpacks and you face such an error, try `condor_spool` or `condor` instead of `1nh`
 ```
