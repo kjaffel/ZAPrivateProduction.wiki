@@ -1,5 +1,4 @@
-# Preparing the Cards : 
- The gridpack production depends on the following aspects:
+The gridpack production depends on the following aspects:
 
    1.  Cards: A set of files that tells to MG what process to generate and different options.
    2.  MG distribution.
