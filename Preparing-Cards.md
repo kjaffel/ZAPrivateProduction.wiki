@@ -7,9 +7,9 @@ The gridpack production depends on the following aspects:
 If one of these fails, everything fails. 
  The set of cards are composed of:
 
-   1.  XXX_proc_card.dat: Is where you declare the process that ou are interested in generate.
-   2.  XXX_run_card.dat: Is where you define different variables that sets particular options on how MG runs and generate the process.
-   3.  XXX_param_card.dat: Is where you set the different values of the parameters of the model as masses. 
+   1.  XXX_proc_card.dat: This is where you declare the process that you are interested in generating.
+   2.  XXX_run_card.dat: This is where you define different variables that set particular options on how MG runs and generate the process.
+   3.  XXX_param_card.dat: This is where you set the different values of the parameters of the model as masses. 
    4.  XXX_madspin_card.dat:
 
 XXX stands for the name of the production you are interested to give, that can be whatever string but should be the same in all the cards.
@@ -53,9 +53,19 @@ set param_card 36 width Auto
 set param_card 37 width Auto
 ```
 ## run_card.dat: 
-- [Matching and merging ](http://hep.ucsb.edu/people/cag/Matching.pdf)
-- [choice of asrwgtflavor](https://answers.launchpad.net/mg5amcnlo/+question/269595)
-- The default number of unweighted events requested in aMC@NLO is nevents = 1E4.
+* ### [Matching and merging ?](http://hep.ucsb.edu/people/cag/Matching.pdf)
+* ### [choice of asrwgtflavor ?](https://answers.launchpad.net/mg5amcnlo/+question/269595)
+* ### maxjetflavor?  
+If you set maxjetflavor on 4 then the cut on the b quark and the other jet are different.
+For example for the pt cut, the b are cut following "ptb" variable while the other following "ptj" variable.
+
+If you set maxjetflavor on 5 then the b quark and the other jet are cut in the same way.
+In this case both are cut following "ptj" variable.
+
+At leading order and without matching, you can use either one or the other.
+
+When you use matching, the value is also used to know how many flavor should be include in the matching scheme.
+In that case maxjetflavor on 5 makes sense only if the mass of the b-quark is set at zero.
 ## Useful Notes: 
 - Check the [Link to OLD 2HDM cards](https://github.com/cms-sw/genproductions/tree/60013422c59c7c56c39441896f296cb371094777/bin/MadGraph5_aMCatNLO/cards/production/13TeV/higgs/HToZATo2L2B)
 - Check the [Link to my 2HDM cards for full run2 Ulegacy]( https://github.com/kjaffel/ZAPrivateProduction/tree/master/PrivateProd_run2 )
