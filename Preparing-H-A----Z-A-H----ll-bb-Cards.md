@@ -55,10 +55,8 @@ set param_card 37 width Auto
 ## run_card.dat: 
 - [Matching and merging ](http://hep.ucsb.edu/people/cag/Matching.pdf)
 - [choice of asrwgtflavor](https://answers.launchpad.net/mg5amcnlo/+question/269595)
-
+- The default number of unweighted events requested in aMC@NLO is nevents = 1E4.
 ## Useful Notes: 
 - Check the [Link to OLD 2HDM cards](https://github.com/cms-sw/genproductions/tree/60013422c59c7c56c39441896f296cb371094777/bin/MadGraph5_aMCatNLO/cards/production/13TeV/higgs/HToZATo2L2B)
-- Check the [Link to my 2HDM cards for full run 2 ]( https://github.com/kjaffel/ZAPrivateProduction/tree/master/PrivateProd_run2 )
-- Be careful you need to keep an eye on discussion and report of known issues in centrally produced MC [here](https://twiki.cern.ch/twiki/bin/view/CMS/MCKnownIssues) !!
-- The default number of unweighted events requested in aMC@NLO is nevents = 1E4.
-- When a fixed renormalization and factorisation scale was used, normally the renormalization and factorisation scale factor was set to muR_ref_fixed = muF1_ref_fixed = muF2_ref_fixed = 235 GeV.
+- Check the [Link to my 2HDM cards for full run2 Ulegacy]( https://github.com/kjaffel/ZAPrivateProduction/tree/master/PrivateProd_run2 )
+- Be careful you need to keep an eye on discussion and report of known issues in centrally produced MC [here](https://twiki.cern.ch/twiki/bin/view/CMS/MCKnownIssues)!
